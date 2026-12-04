@@ -1,16 +1,26 @@
-## Hi there 👋
+ Hi, I'm Mohamed Mamdoh 👋
 
-<!--
-**dohamamdoh161-stack/dohamamdoh161-stack** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+IT Specialist | Penetration Tester | Automation
+📍 Cairo, Egypt
 
-Here are some ideas to get you started:
+I help small and medium businesses secure their systems, automate repetitive IT work, and keep their infrastructure running smoothly.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Services
+- 🔐 **Penetration Testing**: web apps, networks, and vulnerability assessment with clear, actionable reports
+- ⚙️ **Automation**: Python and Bash scripts that save hours of manual work
+- 🖥️ **IT Support & Network Administration**: troubleshooting, setup, and hardening
+
+## 🧰 Tech Stack
+**Security:** Kali Linux, Nmap, Burp Suite, Metasploit
+**Scripting:** Python, Bash, PowerShell
+**Web:** HTML, JavaScript, PHP, SQL
+**Foundations:** Linux, Networking, Windows Server
+
+## 📂 Featured Projects
+Coming soon: automation tools, lab write-ups, and a sample pentest report.
+
+## 📫 Contact
+- LinkedIn: [Mohamed Mamdoh](https://www.linkedin.com/in/mohamed-mamdoh-9907442a7/)
+- Facebook: (https://web.facebook.com/profile.php?id=61597323865887)
+
+> ⚠️ All security content here is for educational purposes and authorized testing only.
